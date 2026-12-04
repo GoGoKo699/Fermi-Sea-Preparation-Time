@@ -2,7 +2,7 @@
 
 An accurate stationary state and a useful preparation procedure impose different demands. A reservoir can have a stationary state with substantial overlap with the critical Fermi sea while approaching it extremely slowly. The present result determines whether better filter coefficients can remove that slow preparation without increasing the spatial order.
 
-The [paired theorem](paired_reservoirs.md) makes this comparison even with an arbitrary translation-invariant quadratic Hamiltonian. At fixed whole-state overlap, the logarithm of the optimized time has order $`(\log N)^3`$ from a sufficiently large logarithm-squared radius budget up to any fixed sublinear power of $`N`$. The known geometric-root reservoir attains this order wherever its radius fits.
+The [paired theorem](paired_reservoirs.md) gives a lower bound even with an arbitrary translation-invariant quadratic Hamiltonian. The [finite-radius construction](radius_time_tradeoff.md) matches it from a sufficiently large logarithm-squared radius to full-ring support. Between those endpoints, a higher-degree Fejér polynomial improves the stationary occupations far from each Fermi point. Fewer momenta then need strong geometric-root suppression, and the smallest correct damping rate can be larger.
 
 ## The physical competition
 
@@ -41,7 +41,7 @@ This operational argument avoids identifying an occupation damping rate with the
 
 ## What this changes for reservoir design
 
-The [stationary companion](https://github.com/GoGoKo699/Fermi-Sea-Reservoir-Locality/blob/main/science/jump_radius.md) proves the minimum jump radius of order $`(\log N)^2`$ and supplies a reservoir attaining that order. Polynomial worst-input preparation time requires $`R_J+1\ge N\exp[-O((\log N)^{1/3})]`$. Full-ring momentum-selective jumps attain logarithmic time. The smallest radius allowing polynomial time lies between those two bounds.
+The [stationary companion](https://github.com/GoGoKo699/Fermi-Sea-Reservoir-Locality/blob/main/science/jump_radius.md) proves the minimum stationary jump radius of order $`(\log N)^2`$ and supplies a reservoir attaining that order. For a fixed polynomial time exponent and whole-state overlap, the minimum preparation radius is $`N\exp[-\Theta((\log N)^{1/3})]`$. Full-ring momentum-selective jumps attain logarithmic time.
 
 Efficient digital construction or simulation of a spectrally filtered jump is also a different resource statement. A spectral projector with favorable abstract mixing may have long spatial tails. The [related-work account](../references/RELATED_WORK.md) separates exact-target tail bounds, rapid-mixing results, the inherited rational filters, and the finite-support time optimum proved here.
 

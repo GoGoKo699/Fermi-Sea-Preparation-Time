@@ -12,7 +12,7 @@ The [separate gain/loss result](time_converse.md) uses a per-mode occupation-rat
 
 ## Larger range, precision and implementation
 
-The paired bound scales as $`[\log(N/(R_J+1))]^3`$ for the logarithm of one plus normalized time. At every fixed $`\epsilon\in(0,1)`$, the optimal logarithm has order $`(\log N)^3`$ from a sufficiently large logarithm-squared radius budget up to $`N^{1-\epsilon}`$. Polynomial normalized time requires $`R_J+1\ge N\exp[-O((\log N)^{1/3})]`$. Full-ring support gives a logarithmic-time construction. The exact radius that permits polynomial time remains open between these endpoints.
+For radius budgets between a sufficiently large logarithm-squared radius and half the ring size, the [matched time law](radius_time_tradeoff.md) gives the order of the logarithm of one plus normalized time. For fixed polynomial exponent and target overlap, the minimum radius is $`N\exp[-\Theta((\log N)^{1/3})]`$. The multiplicative constant in the exponent and the optimal time at an individual finite ring size remain undetermined.
 
 The coefficients may be arbitrary finite complex numbers. The [explicit compact reservoir](construction.md) has a sufficient finite-precision specification. The bounds charge rate, radius and elapsed Lindblad time. They do not establish a microscopic bath implementation, a calibration lower bound or an end-to-end hardware runtime.
 

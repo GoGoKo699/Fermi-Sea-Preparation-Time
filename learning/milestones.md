@@ -242,10 +242,10 @@ Dependencies below point only backward. Source pointers identify where to develo
 - **Conceptual connection:** Stationarity supplies the selectivity constraint, while parity bounds the finite-time event without a Liouvillian gap identification.
 - **Source pointers:** [Scalar rate score](../science/paired_reservoirs.md#1-a-scalar-rate-score-for-a-paired-reservoir), [pair-parity witness](../science/paired_reservoirs.md#2-pair-parity-is-a-physical-time-witness) and [finite Fock-space check](../verification/README.md#what-is-checked).
 
-### M30 — The optimized time and its range boundary
+### M30 — Matching the radius–time law
 
-- **Central question:** How far must jumps reach to allow polynomial preparation time, and where is that boundary still open?
-- **Understanding target:** Explain how the rate lower bound from parity lets a local Taylor approximation transfer the stationary odds to a polynomial pair, whose root budget yields the time lower bound. Distinguish the fixed sublinear-power window from the full-ring logarithmic-time construction.
-- **Dependencies and story role:** M15–M16 and M25–M29; ends with the scope of both the finite-size gain/loss theorem and the paired-reservoir theorem.
-- **Conceptual connection:** The minimum radius for stationary accuracy is logarithm-squared. Polynomial all-input preparation requires a radius within a subpolynomial factor of the ring size.
-- **Source pointers:** [Taylor window](../science/paired_reservoirs.md#3-taylor-approximation-near-the-fermi-crossing), [constructive endpoints](../science/paired_reservoirs.md#4-matching-constructions), [limitations](../science/limitations.md), [related work](../references/RELATED_WORK.md) and [anchor bridge](anchor_bridge.md).
+- **Central question:** How far must jumps reach to allow polynomial preparation time?
+- **Understanding target:** Use the Taylor and root-budget argument for the lower bound. For the upper bound, split the aggregate error into edge and bulk sums and track how the Fejér and geometric-root degrees set the physical jump radius. Compare both bounds at a fixed polynomial time exponent.
+- **Dependencies and story role:** M15–M16 and M25–M29 connect stationary selectivity, jump support and the pair-parity witness to the matched law.
+- **Conceptual connection:** The minimum radius for stationary accuracy is logarithm-squared. Polynomial all-input preparation requires a radius within a subpolynomial factor of the ring size, with the exponent order fixed by the matched time bounds.
+- **Source pointers:** [Taylor window](../science/paired_reservoirs.md#3-taylor-approximation-near-the-fermi-crossing), [finite-radius construction](../science/radius_time_tradeoff.md), [scope](../science/limitations.md), [related work](../references/RELATED_WORK.md) and [anchor bridge](anchor_bridge.md).

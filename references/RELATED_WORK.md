@@ -8,6 +8,8 @@ The question here is the time an autonomous finite-support reservoir needs to pr
 
 The paired converse here uses the stationary gain and loss Gram matrices to bound dissipative selectivity and pair parity to bound finite-time preparation. Applying a local Taylor approximation and the discrete root estimate gives $`\log(1+\Gamma t)\ge c_f[\log(N/(R_J+1))]^3`$. Thus the inherited slow construction attains the optimum order throughout the fixed sublinear-power radius regime in which it fits. The original separate gain/loss converse uses a weighted root depth and Jensen attenuation to give an explicit finite-size bound for that subclass.
 
+The [matched finite-radius construction](../science/radius_time_tradeoff.md) composes the inherited geometric roots with a classical Fejér average of the occupation step. The average is itself a bounded polynomial of finite Fourier degree. Squaring the wrong-to-correct amplitude ratio makes the bulk error summable, so the geometric roots only need to control the remaining edge region. This controls total stationary error and the minimum physical damping rate at the same strict radius.
+
 ## Exact locality and relaxation results
 
 | Source | Operational model and established result | Relation to the present theorem |
@@ -17,6 +19,8 @@ The paired converse here uses the stationary gain and loss Gram matrices to boun
 | Zhan et al. [4] | Spectrally filtered Lindblad preparation, mixing-time bounds for quasifree models, and rapid mixing for specified weakly interacting gapped spin and fermion classes. The filtered jumps are constructed from Hamiltonian evolution. | These positive results do not impose the present strict-support constraint on a critical Fermi-sea reservoir. A short abstract mixing time is not a statement that the required filtered jumps have logarithm-squared strict spatial support. |
 
 For [2], the normalization $`\lVert B\rVert_{\mathrm{op}}=1`$ makes the overall dissipative scale explicit. Equations (6)–(8) and Appendix C relate momentum-weight zeros to spatial tails and asymptotic relaxation. Appendix F explains how small amplitudes amplify truncation errors and how profile changes alter finite-size performance. The paired converse allows those profile changes and applies uniformly to all admissible linear jump families.
+
+The matching upper bound uses size-dependent strictly supported jumps and permits a controlled stationary error in squared whole-state overlap. It assigns a lower damping rate to every sampled momentum while keeping that aggregate error small. The construction addresses the optimization under a hard radius and fixed fidelity, whereas [2] starts with exact-target reservoirs and analyzes particular truncations, and [3] imposes an exact local dark-state condition.
 
 In [3], the jump functions used for exact locality are shared across system sizes. Its end matter gives $`G\propto hP_+`$ and a mixing bound proportional to $`\Delta_h^{-2}\log(N/\epsilon^2)`$; the uniform-weight choice $`G\propto P_+`$ instead has constant mode damping. At a sign-changing Fermi crossing the latter spectral projector is nonlocal. Neither comparison contradicts a time lower bound that simultaneously charges strict spatial support and whole-state fidelity.
 
