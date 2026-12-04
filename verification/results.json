@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-11-23T13:16:33.680104+00:00",
+  "checked_at_utc": "2026-12-04T07:09:43.609032+00:00",
   "environment": {
-    "python": "3.12.14",
+    "python": "3.12.16",
     "numpy": "2.3.5",
     "mpmath": "1.3.0",
     "scipy": "1.17.0"
@@ -75,6 +75,63 @@
       "unwanted_rate_slack": 0.20231343064675167,
       "even_parity_slack": 0.007511196967304783
     }
+  },
+  "radius_time_tradeoff": {
+    "interval_witness": {
+      "ring_size": 1026,
+      "directed_interval_decimal_precision": 40,
+      "stationary_wrong_sum_enclosure": "[0.00201869264535957070122755454234031915875693812, 0.00201869264535957070122755454234031915968349909]",
+      "normalized_minimum_rate_lower": "[1.23026953083196206706327463628384966506288039e-29, 1.23026953083196206706327463628384966506288039e-29]",
+      "log_normalized_time_upper": "[68.8854345882779984711163615311816731740295567, 68.8854345882779984711163615311816731740295567]",
+      "whole_state_infidelity_upper_bound_enclosure": "[0.0420186926453595707012275545423403191587444435, 0.0420186926453595707012275545423403191596800176]"
+    },
+    "fft_witnesses": [
+      {
+        "ring_size": 1026,
+        "fejer_parameter": 10,
+        "root_parameter": 4,
+        "jump_radius_bound": 153,
+        "stationary_wrong_sum": 0.0020186926453597026,
+        "log_normalized_time_upper": 68.88543458827806,
+        "max_off_support_fft_coefficient": 4.341273077753182e-17
+      },
+      {
+        "ring_size": 4098,
+        "fejer_parameter": 23,
+        "root_parameter": 5,
+        "jump_radius_bound": 572,
+        "stationary_wrong_sum": 3.928332716181753e-07,
+        "log_normalized_time_upper": 127.68042080839577,
+        "max_off_support_fft_coefficient": 9.866547106445969e-17
+      },
+      {
+        "ring_size": 16386,
+        "fejer_parameter": 47,
+        "root_parameter": 5,
+        "jump_radius_bound": 1196,
+        "stationary_wrong_sum": 0.0016730683917753214,
+        "log_normalized_time_upper": 130.68438904806231,
+        "max_off_support_fft_coefficient": 2.0220000710028163e-16
+      },
+      {
+        "ring_size": 65538,
+        "fejer_parameter": 127,
+        "root_parameter": 5,
+        "jump_radius_bound": 3276,
+        "stationary_wrong_sum": 0.021775270845866723,
+        "log_normalized_time_upper": 131.85542667164202,
+        "max_off_support_fft_coefficient": 1.2576426248573616e-16
+      },
+      {
+        "ring_size": 262146,
+        "fejer_parameter": 251,
+        "root_parameter": 6,
+        "jump_radius_bound": 9250,
+        "stationary_wrong_sum": 0.0007172575847165671,
+        "log_normalized_time_upper": 222.14664275805603,
+        "max_off_support_fft_coefficient": 2.3083128405222036e-16
+      }
+    ]
   },
   "geometric_root_construction": {
     "epsilon_parameter": 0.1,

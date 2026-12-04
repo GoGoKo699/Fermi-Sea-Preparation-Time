@@ -8,7 +8,7 @@ Let $`N=4M+2`$ and fill the momenta with $`\cos k>0`$ on the periodic ring, with
 \log(1+\Gamma t)\ge c_f [\log S]^3.
 ```
 
-For polynomial normalized time $`\Gamma t\le N^p`$ with fixed $`p>0`$, this gives $`R_J+1\ge N\exp[-O_{f,p}((\log N)^{1/3})]`$ (also valid if $`S\lt S_f`$). For each fixed $`0<\epsilon<1`$, any $`R_J\le N^{1-\epsilon}`$ entails cubic-logarithmic normalized log-time. The inherited $`O((\log N)^2)`$-radius separate gain/loss filters attain the same time order for every budget from a sufficiently large constant times $`(\log N)^2`$ up to $`N^{1-\epsilon}`$. At radius $`N/2`$, inverse discrete Fourier transforms of the two occupation masks give exact rate-filter preparation in $`O_f(\Gamma^{-1}\log N)`$, the unrestricted-radius optimal time order. The smallest radius that allows polynomial time remains open up to the displayed subpolynomial factor.
+For polynomial normalized time $`\Gamma t\le N^p`$ with fixed $`p>0`$, this gives $`R_J+1\ge N\exp[-O_{f,p}((\log N)^{1/3})]`$ (also valid if $`S\lt S_f`$). The [finite-radius construction](radius_time_tradeoff.md) matches the radius order for polynomial time and the logarithmic time dependence across the radius interval starting at a sufficiently large logarithm-squared budget. At radius $`N/2`$, inverse discrete Fourier transforms of the two occupation masks additionally give an exact stationary target and $`O_f(\Gamma^{-1}\log N)`$ time.
 
 The [stationary companion result](https://github.com/GoGoKo699/Fermi-Sea-Reservoir-Locality/blob/main/science/jump_radius.md) allows unrestricted jump and Hamiltonian strengths. If there is a unique physical stationary state with overlap at least $`f`$, then $`R_J=\Omega_f((\log N)^2)`$ even with unrestricted translation-invariant quadratic Hamiltonian. The existing filters give the matching order. The same radius lower bound applies under finite all-input success. The temporal result needs neither uniqueness nor convergence as a hypothesis.
 
@@ -66,6 +66,8 @@ For any root $`z`$ of either approximant, its contribution to the absolute contr
 These root deletions cost at most $`4m`$ further nodes. All deletions together cost $`O((m+E/\delta)S^{-1/4})=o(1)`$ in weight. Factoring $`A,B`$, their leading coefficients cancel in the contrast. The retained contrast therefore contributes at least $`(\log S)^2/64`$ and at most $`(2m)\pi^2/2`$. Take $`c_0=1/(256\pi^2)`$ to contradict by a strict margin. All constants may be fixed before the large-$`S`$ limit, with the size threshold allowed to depend on $`f`$.
 
 ## 4. Matching constructions
+
+The [finite-radius construction](radius_time_tradeoff.md) composes a bounded Fejér polynomial with the inherited positive roots. It gives the matching radius dependence with the same pair cap and whole-state criterion.
 
 The [compact filter](construction.md) uses $`H=0`$ and separate gain/loss, so it is admissible. A constant rescaling adjusts the per-momentum cap to the pair cap. Its analytic whole-register upper bound supplies the stated tight time order whenever its radius fits. At full radius, Fourier-transform the amplitude masks $`\sqrt{\Gamma/2}\,1_{\{\cos k>0\}}`$ for gain and $`\sqrt{\Gamma/2}\,1_{\{\cos k<0\}}`$ for loss back to real space. Each has support on the full ring, the pair cap holds, and the separate gain/loss population formula gives exact worst-input squared overlap $`(1-e^{-\Gamma t/2})^N`$.
 

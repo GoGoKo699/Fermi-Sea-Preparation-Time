@@ -121,7 +121,7 @@ R=O_\epsilon((\log N)^2),\qquad
 \log(1+\Gamma t)=O_\epsilon((\log N)^3).
 ```
 
-Together with the universal temporal converse this proves matching cubic-logarithmic order for the logarithm of the optimized preparation time, at a sufficiently large fixed logarithm-squared range budget. It does not establish an optimal leading constant or a fast construction at larger ranges.
+Together with the universal temporal converse this proves matching cubic-logarithmic order for the logarithm of the optimized preparation time at a sufficiently large fixed logarithm-squared range budget. The [larger-radius construction](radius_time_tradeoff.md) uses these geometric roots after a finite Fourier mask and obtains the matched dependence on radius.
 
 ## Finite coefficients and charged resources
 

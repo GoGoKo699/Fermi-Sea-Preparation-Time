@@ -18,6 +18,7 @@ import numpy as np
 import scipy
 
 from paired_reservoirs import run as paired_reservoirs_check
+from radius_time_tradeoff import run as radius_time_tradeoff_check
 
 
 def require(condition, message):
@@ -511,6 +512,7 @@ def main():
               "scientific_limit": "Finite numerical diagnostics do not prove asymptotics, arbitrary-root inequalities, or literature priority.",
               "fock_lindblad": fock_check(),
               "paired_reservoirs": paired_reservoirs_check(),
+              "radius_time_tradeoff": radius_time_tradeoff_check(),
               "geometric_root_construction": geometric_checks(),
               "weighted_root_deletion": root_diagnostics(),
               "clipping_jensen": clipping_jensen_diagnostics(),

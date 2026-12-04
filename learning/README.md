@@ -13,7 +13,7 @@ The learning route uses one anchor: **Heinz-Peter Breuer and Francesco Petruccio
 | Spatial support | A finite-support jump becomes a finite-degree Fourier polynomial. Stationary occupations depend on a ratio of rates. | [Bridge](anchor_bridge.md#from-spatial-support-to-a-polynomial-question); [rate polynomials](../science/time_converse.md#rate-polynomials-and-their-finite-ring-norm) |
 | The gain/loss obstruction | Accuracy across many scales forces roots deep near a Fermi point; bounded physical rates then force slow relaxation. | [Weighted root budget](../science/root_budget.md); [time converse](../science/time_converse.md) |
 | Pairing and the larger range law | Stationarity controls the wrong jump rate in each pair. From an odd input, pair parity turns total jump strength into a time witness. | [Paired theorem](../science/paired_reservoirs.md) |
-| The complete result | The inherited compact reservoir attains the lower-bound order throughout the fixed sublinear-power radius regime where the filter fits. | [Construction](../science/construction.md); [limitations](../science/limitations.md) |
+| The matched radius–time law | A finite Fourier mask handles bulk errors, and the inherited roots supply the remaining selectivity near the crossing. The rate floor sets the preparation time at each radius order. | [Optimal radius–time law](../science/radius_time_tradeoff.md) and [scope](../science/limitations.md) |
 
 The background phase ends by assembling the physical task and the polynomial representation. The narrative phase follows the weighted-root mechanism through its physical rate bound and matching construction, then uses pair parity to reach the wider theorem. The specialist proof pages remain the authority for constants and finite-size conditions.
 
@@ -93,4 +93,4 @@ In the ring, the desired occupation changes at the Fermi points. The [gain/loss 
 \log(1+\Gamma T_{\mathrm{opt}})=\Theta((\log N)^3).
 ```
 
-The [paired theorem](../science/paired_reservoirs.md) allows mixed jumps and arbitrary translation-invariant pairing. It uses a fixed overlap from every physical input to show the same cubic-logarithmic order across all fixed sublinear powers of the radius budget, once the compact construction fits. The [source bridge](anchor_bridge.md#the-bridge-ends-at-the-actual-theorem) connects the separate gain/loss calculation to the pairing proof.
+The [paired theorem](../science/paired_reservoirs.md) allows mixed jumps and arbitrary translation-invariant pairing. Its lower bound and the [finite-radius construction](../science/radius_time_tradeoff.md) determine the logarithmic time order throughout the stated radius interval. The [source bridge](anchor_bridge.md#the-bridge-ends-at-the-actual-theorem) connects the exact occupation dynamics, the pairing proof and the two-filter construction.
