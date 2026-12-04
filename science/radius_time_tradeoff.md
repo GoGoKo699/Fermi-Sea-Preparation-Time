@@ -27,7 +27,7 @@ On $`0\le u\le 1/d`$, $`F_d(u)\ge (4/\pi^2)d`$ by the chord bound for sine in th
 \mathrm{sgn}x_d(k)=\mathrm{sgn}\cos k .
 ```
 
-The $`1/40`$ constant is valid since $`(4/\pi^2-\pi/10)/\pi>1/40`$. The wrong-half segment of the Fejér convolution lies outside the interval $`[-\delta,\delta]`$. Since $`F_d(u)\le \pi^2/(d u^2)`$ for $`0<u\le\pi`$,
+The $`1/40`$ constant is valid since $`(4/\pi^2-\pi/10)/\pi>1/40`$. The wrong-half segment of the Fejér convolution lies outside the interval $`[-\delta,\delta]`$. Since $`F_d(u)\le \pi^2/(d u^2)`$ for $`0\lt u\le\pi`$,
 
 ```math
 1-|x_d(k)|\le \frac2\pi\int_\delta^\pi F_d(u)\,du
