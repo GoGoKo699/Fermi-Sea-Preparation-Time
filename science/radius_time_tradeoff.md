@@ -13,7 +13,7 @@ For every fixed $`p>0`$, the smallest radius allowing $`\Gamma t\le N^p`$ is $`N
 
 ## Fejér polynomial and its bounds
 
-Let $`d\ge10`$ be an integer, $`F_d(u)=\sin^2(du/2)/(d\sin^2(u/2))`$ with $`F_d(0)=d`$, and $`x_d=(1/2\pi)F_d*\operatorname{sgn}(\cos)`$ on the circle. This real even trigonometric polynomial has degree $`d-1`$, is bounded by one in magnitude, and satisfies $`x_d(k+\pi)=-x_d(k)`$. For a point on the positive half band, write $`k=\pi/2-\delta`$ by reflection, where $`0\le\delta\le\pi/2`$ is the distance to the nearest Fermi point. The exact expression is
+Let $`d\ge10`$ be an integer, $`F_d(u)=\sin^2(du/2)/(d\sin^2(u/2))`$ with $`F_d(0)=d`$, and $`x_d=(1/2\pi)F_d*\mathrm{sgn}(\cos)`$ on the circle. This real even trigonometric polynomial has degree $`d-1`$, is bounded by one in magnitude, and satisfies $`x_d(k+\pi)=-x_d(k)`$. For a point on the positive half band, write $`k=\pi/2-\delta`$ by reflection, where $`0\le\delta\le\pi/2`$ is the distance to the nearest Fermi point. The exact expression is
 
 ```math
 x_d(k)=\frac1\pi\left[\int_0^\delta F_d(u)\,du-\int_{\pi-\delta}^{\pi}F_d(u)\,du\right].
@@ -24,7 +24,7 @@ On $`0\le u\le 1/d`$, $`F_d(u)\ge (4/\pi^2)d`$ by the chord bound for sine in th
 ```math
 |x_d(k)|\ge \tfrac1{40}\min(1,d\delta),
 \qquad
-\operatorname{sgn}x_d(k)=\operatorname{sgn}\cos k .
+\mathrm{sgn}x_d(k)=\mathrm{sgn}\cos k .
 ```
 
 The $`1/40`$ constant is valid since $`(4/\pi^2-\pi/10)/\pi>1/40`$. The wrong-half segment of the Fejér convolution lies outside the interval $`[-\delta,\delta]`$. Since $`F_d(u)\le \pi^2/(d u^2)`$ for $`0<u\le\pi`$,
