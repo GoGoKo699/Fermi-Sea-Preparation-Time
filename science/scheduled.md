@@ -52,26 +52,26 @@ u_\mu(k)=\sum_r u_{\mu r}e^{irk},
 
 with the same Fourier convention for $`w_\mu`$. Write $`\mathcal G_k(t)`$ for this two-mode generator. An even observable on the pair commutes with odd operators on disjoint modes. All other dissipators vanish on it in the adjoint equation, as do the other Hamiltonian commutators. Odd expectations vanish throughout because parity invariance of states is preserved. Thus the physical pair marginal obeys the ordinary two-mode Lindblad equation with generator $`\mathcal G_k(t)`$. No factorization assumption on a general input is needed.
 
-At two interior momenta $`k,\ell`$ put $`d=|k-\ell|`$. Operator norms in the common Fock basis satisfy
+At two interior momenta $`k,\ell`$ put $`d=|k-\ell|`$. Write $`p(A)`$ for the operator norm and $`q(\Phi)`$ for the trace-norm induced superoperator norm. In the common Fock basis the bounds are
 
 ```math
 \begin{aligned}
-\|H_k-H_\ell\|&\le6d,\\
-\|L_{\mu,\pm k}\|&\le\sqrt3\,a_\mu,\\
-\|L_{\mu,\pm k}-L_{\mu,\pm\ell}\|&\le\sqrt2\,a_\mu d.
+p(H_k-H_\ell)&\le6d,\\
+p(L_{\mu,\pm k})&\le\sqrt3\,a_\mu,\\
+p(L_{\mu,\pm k}-L_{\mu,\pm\ell})&\le\sqrt2\,a_\mu d.
 \end{aligned}
 ```
 
-Indeed each number coefficient changes by at most $`2|J|d`$, and the pairing term and its adjoint together cost at most $`4|D|d`$. For a linear fermionic operator $`A`$, its squared norm is bounded by $`\|\{A,A^\dagger\}\|`$. Cauchy–Schwarz on its Fourier coefficients gives the two jump bounds, since $`\sum_{r=-1}^1r^2=2`$.
+Indeed each number coefficient changes by at most $`2|J|d`$, and the pairing term and its adjoint together cost at most $`4|D|d`$. For a linear fermionic operator $`A`$, its squared norm is bounded by $`p(\{A,A^\dagger\})`$. Cauchy–Schwarz on its Fourier coefficients gives the two jump bounds, since $`\sum_{r=-1}^1r^2=2`$.
 
 In the induced trace norm, expanding both products in the dissipator gives
 
 ```math
-\|\mathcal D[A]-\mathcal D[B]\|_{1\to1}
-\le 2(\|A\|+\|B\|)\|A-B\|.
+q(\mathcal D[A]-\mathcal D[B])
+\le 2(p(A)+p(B))p(A-B).
 ```
 
-Summing both signs over families and adding the commutator bound gives $`\|\mathcal G_k(t)-\mathcal G_\ell(t)\|_{1\to1}\le C d`$ with $`C=12+8\sqrt6`$. There is no time derivative of a control in this estimate.
+Summing both signs over families and adding the commutator bound gives $`q(\mathcal G_k(t)-\mathcal G_\ell(t))\le C d`$ with $`C=12+8\sqrt6`$. There is no time derivative of a control in this estimate.
 
 The two vacuum marginals start equal. With $`\Phi_k(T,t)`$ the propagator of $`\mathcal G_k`$, variation of constants gives
 
