@@ -1,6 +1,6 @@
 # What makes a compact reservoir slow?
 
-An accurate stationary state and a useful preparation procedure impose different demands. A reservoir can have a stationary state with substantial overlap with the critical Fermi sea while approaching it extremely slowly. The present result determines whether better filter coefficients can remove that slow preparation without increasing the spatial order.
+An accurate stationary state and a useful preparation procedure impose different demands. A reservoir can have a stationary state with substantial overlap with the critical Fermi sea while approaching it extremely slowly. For a fixed generator the autonomous law determines whether better filter coefficients can remove that slow preparation without increasing the spatial order.
 
 The [paired theorem](paired_reservoirs.md) gives a lower bound even with an arbitrary translation-invariant quadratic Hamiltonian. The [finite-radius construction](radius_time_tradeoff.md) matches it from a sufficiently large logarithm-squared radius to full-ring support. Between those endpoints, a higher-degree Fejér polynomial improves the stationary occupations far from each Fermi point. Fewer momenta then need strong geometric-root suppression, and the smallest correct damping rate can be larger.
 
@@ -41,10 +41,16 @@ This operational argument avoids identifying an occupation damping rate with the
 
 ## What this changes for reservoir design
 
-The [stationary companion](https://github.com/GoGoKo699/Fermi-Sea-Reservoir-Locality/blob/main/science/jump_radius.md) proves the minimum stationary jump radius of order $`(\log N)^2`$ and supplies a reservoir attaining that order. For a fixed polynomial time exponent and whole-state overlap, the minimum preparation radius is $`N\exp[-\Theta((\log N)^{1/3})]`$. Full-ring momentum-selective jumps attain logarithmic time.
+The [stationary companion](https://github.com/GoGoKo699/Fermi-Sea-Reservoir-Locality/blob/main/science/jump_radius.md) proves the minimum stationary jump radius of order $`(\log N)^2`$ and supplies a reservoir attaining that order. For a fixed polynomial time exponent and whole-state overlap, the minimum autonomous preparation radius is $`N\exp[-\Theta((\log N)^{1/3})]`$. Full-ring momentum-selective jumps attain logarithmic time.
 
 Efficient digital construction or simulation of a spectrally filtered jump is also a different resource statement. A spectral projector with favorable abstract mixing may have long spatial tails. The [related-work account](../references/RELATED_WORK.md) separates exact-target tail bounds, rapid-mixing results, the inherited rational filters, and the finite-support time optimum proved here.
 
+## Separating erasure from preparation
+
+A fixed generator must succeed even on its own stationary input. Its jump coefficients therefore carry the imprint of the Fermi surface. A [schedule](scheduled.md) can let dissipation forget the initial state by cooling a different, gapped Hamiltonian. This step takes logarithmic time. Pairing then changes the occupations coherently while the dissipator is off. Its vanishing matrix elements at zero and $`\pi`$ make the choice of the cooled state decisive.
+
+The programmed ramp spends order $`N`$ time resolving momenta separated by order $`1/N`$. A bound just on the worst pair's excitation probability would leave an extensive number of potential errors. The schedule instead makes the squared excitation amplitude fall at least as fast as $`r^{-3/2}`$ for the pair at distance $`r\pi/N`$ from the Fermi surface. The summed error stays small even on a growing ring.
+
 ## Scope of the conclusion
 
-The main result allows arbitrary pairing and strength in a one-site-translation-invariant quadratic Hamiltonian. Its budget $`\Gamma`$ bounds the total jump amplitude squared per momentum pair. The narrower result uses number-conserving coherent dynamics, separate gain and loss and a per-momentum occupation-rate cap. Additional persistent modes, enlarged cells, time-dependent controls, measurements and feedback lie outside these models. The [limitations](limitations.md) give the complete scope.
+The autonomous law permits arbitrary pairing and strength in a one-site-translation-invariant quadratic Hamiltonian. Its budget $`\Gamma`$ bounds the total squared jump amplitudes per momentum pair. The narrower occupation result uses number-conserving coherent dynamics, separate gain and loss and a per-momentum rate cap. The scheduled result charges coherent strength too, with both budgets imposed per cell. Its output is evaluated at the end of the schedule. See the [limitations](limitations.md) for the complete scope.

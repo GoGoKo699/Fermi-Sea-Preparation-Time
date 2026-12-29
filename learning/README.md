@@ -1,6 +1,6 @@
-# Learn the preparation-time theorem
+# Learn the preparation-time laws
 
-A reservoir may have the right destination and still take an extremely long time to get there. This project asks how quickly a spatially compact reservoir can prepare an entire critical Fermi sea from an arbitrary physical initial state.
+A reservoir may have the right destination and still take an extremely long time to get there. This project asks how quickly a spatially compact reservoir can prepare an entire critical Fermi sea from an arbitrary physical initial state. It also asks how fast preparation can be if the controls can change as the state evolves.
 
 The learning route uses one anchor: **Heinz-Peter Breuer and Francesco Petruccione, *The Theory of Open Quantum Systems* (Oxford University Press, 2002)**. Start with the [source bridge](anchor_bridge.md) for a short section map and the translations needed here. The [30 milestones](milestones.md) organize 14 background targets followed by 16 targets tracing the new argument. They are a map of the science, with no prior assessment or personal progress assumed.
 
@@ -14,8 +14,9 @@ The learning route uses one anchor: **Heinz-Peter Breuer and Francesco Petruccio
 | The gain/loss obstruction | Accuracy across many scales forces roots deep near a Fermi point; bounded physical rates then force slow relaxation. | [Weighted root budget](../science/root_budget.md); [time converse](../science/time_converse.md) |
 | Pairing and the larger range law | Stationarity controls the wrong jump rate in each pair. From an odd input, pair parity turns total jump strength into a time witness. | [Paired theorem](../science/paired_reservoirs.md) |
 | The matched radius–time law | A finite Fourier mask handles bulk errors, and the inherited roots supply the remaining selectivity near the crossing. The rate floor sets the preparation time at each radius order. | [Optimal radius–time law](../science/radius_time_tradeoff.md) and [scope](../science/limitations.md) |
+| Scheduled nearest neighbors | A bound on adjacent generators forces linear time. Cooling a paired state and then removing the pairing meets it. | [Scheduled theorem](../science/scheduled.md) and [bridge](anchor_bridge.md#when-the-generator-can-change) |
 
-The background phase ends by assembling the physical task and the polynomial representation. The narrative phase follows the weighted-root mechanism through its physical rate bound and matching construction, then uses pair parity to reach the wider theorem. The specialist proof pages remain the authority for constants and finite-size conditions.
+The background phase ends by assembling the physical task and the polynomial representation. The narrative phase follows the weighted-root mechanism through its physical rate bound and matching construction, then uses pair parity to reach the wider autonomous theorem. M28–M30 turn to time-dependent controls. The specialist proof pages remain the authority for constants and finite-size conditions.
 
 ## Worked example: two occupations, one slow mode
 
@@ -94,3 +95,11 @@ In the ring, the desired occupation changes at the Fermi points. The [gain/loss 
 ```
 
 The [paired theorem](../science/paired_reservoirs.md) allows mixed jumps and arbitrary translation-invariant pairing. Its lower bound and the [finite-radius construction](../science/radius_time_tradeoff.md) determine the logarithmic time order throughout the stated radius interval. The [source bridge](anchor_bridge.md#the-bridge-ends-at-the-actual-theorem) connects the exact occupation dynamics, the pairing proof and the two-filter construction.
+
+## A six-site test of the schedule
+
+The six-site ring has momenta $`0,\pm\pi/3,\pm2\pi/3,\pi`$. The target fills $`0`$ and $`\pm\pi/3`$. The opposite sides of the Fermi point belong to two distinct pairs. A coherent pairing term can create or remove two particles in a pair. At zero and $`\pi`$, each partner would be the same mode, so pair creation vanishes by the exclusion principle.
+
+Start instead from the vacuum of the bond modes in the [cooling step](../science/scheduled.md#erasing-the-input-and-fixing-the-unpaired-momenta). Its occupations in the order above are $`1,3/4,3/4,1/4,1/4,0`$. Each interior pair is a coherent superposition of empty and full. Measuring immediately would give the entire sea with probability $`(3/4)^2=9/16`$. Here the two members of a pair agree exactly, so multiplying four single-mode probabilities would count each uncertainty twice.
+
+As the pairing strength goes to zero, the ground state of each pair turns toward its desired configuration. The [ramp analysis](../science/scheduled.md#turning-off-the-pairing) bounds how far the moving state can depart from that ground state. The [six-site check](../verification/README.md#scheduled-controls) also runs a much faster ramp that retains most of the original error. On larger rings M30 explains why the distance of each pair from the Fermi surface matters.

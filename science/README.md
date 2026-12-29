@@ -1,6 +1,8 @@
 # Scientific account
 
-The task is to prepare a critical Fermi sea from every physical initial state, with an autonomous translation-invariant fermionic reservoir. Stationary feasibility and elapsed time have different optimal scalings.
+How quickly can translation-invariant dynamics prepare a critical Fermi sea from every physical input? [Scheduled controls](scheduled.md) attain optimal time $`\Theta(N)`$ at squared overlap $`0.9`$ with bounded nearest-neighbor couplings and jumps. The proof compares neighboring momentum pairs, then constructs a cooling stage and a coherent ramp with summable error.
+
+For **autonomous** reservoirs, stationary feasibility and elapsed time have different optimal scalings. The following route develops the dependence on jump radius.
 
 1. [Preparation time with pairing](paired_reservoirs.md) proves the rate–radius–time law for arbitrary linear jumps and arbitrary translation-invariant quadratic Hamiltonians. It reduces stationary block covariances to scalar dissipative selectivity, uses parity to witness time, and applies discrete root deletion to a local Taylor approximation.
 2. [The optimal radius–time law](radius_time_tradeoff.md) proves a matching upper bound from logarithm-squared to full-ring radius. The finite Fourier mask concentrates the remaining stationary-error budget near the Fermi points.

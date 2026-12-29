@@ -1,6 +1,6 @@
 # From open-system dynamics to the Fermi-sea time bound
 
-The single educational anchor is **H.-P. Breuer and F. Petruccione, *The Theory of Open Quantum Systems* (Oxford University Press, 2002)**. Its statistical description of states, quantum operations and Markovian master equations supplies the opening language. The project develops the fermionic reduction, spatial-filter problem, and the weighted-root and pair-parity time bounds.
+The single educational anchor is **H.-P. Breuer and F. Petruccione, *The Theory of Open Quantum Systems* (Oxford University Press, 2002)**. Its statistical description of states, quantum operations and Markovian master equations supplies the opening language. The project develops the fermionic reduction, spatial-filter problem, the weighted-root and pair-parity time bounds, and the scheduled preparation proof.
 
 The [publisher's book record](https://academic.oup.com/book/27757) provides an access route. Oxford's online record is dated 2007 and identifies the paperback ISBN 9780199213900; the selected anchor remains the 2002 book, ISBN 9780198520634. Section identifiers below were checked against the published contents, with the publisher's chapter records confirming their subjects. They are reading pointers, not a claim that the textbook proves the new theorem or that every chapter is required.
 
@@ -46,7 +46,7 @@ The ratio $`a/(a+b)`$ fixes the destination; the sum $`g=a+b`$ fixes occupation 
 | Textbook concept | Repository convention or specialization | Consequence for reading the theorem |
 | --- | --- | --- |
 | Reduced density matrix | $`\rho`$ may be any physical fermionic state, not only a Gaussian state. | Solving covariance dynamics alone would not justify the stated all-input score. |
-| A Markovian semigroup | $`e^{t\mathcal L}`$ with one time-independent generator | Intermediate controls, feedback and time dependence are outside the result. |
+| A Markovian semigroup | $`e^{t\mathcal L}`$ with one time-independent generator | The autonomous law uses this form. A schedule composes maps for different times and need not have a common stationary state. |
 | Hamiltonian plus dissipator | A number-conserving translation-invariant quadratic $`H`$, and separate linear gain/loss jumps | In the separate gain/loss calculation $`H`$ commutes with every occupation. The [paired theorem](../science/paired_reservoirs.md) uses physical pair parity. |
 | Relaxation rate | $`g(k)=a(k)+b(k)`$ | This is a physical occupation damping rate; it is not identified with the full Liouvillian spectral gap. |
 | A transition probability | $`F=\langle\mathrm{FS}_N\rvert\rho\lvert\mathrm{FS}_N\rangle`$ | This is squared pure-target fidelity, with all occupation bits correct at once. |
@@ -134,3 +134,13 @@ For [paired reservoirs](../science/paired_reservoirs.md), particle number within
 At fixed overlap this proves $`\log(1+\Gamma t)\ge c_f[\log(N/(R_J+1))]^3`$ once $`N/(R_J+1)`$ is large. Fermionic pair parity and the stationary Gram inequality are supplied by the project, building on the textbook's Markovian generator and relaxation framework in §§3.2.2 and 3.3.2.
 
 The [finite-radius construction](../science/radius_time_tradeoff.md) uses the two-state relaxation equation from §3.3.2 in each momentum mode. The rate ratio determines stationary occupancy, while the rate sum determines how quickly the occupation forgets its initial value. A Fejér polynomial suppresses the wrong rate far from each Fermi point. The geometric-root filter can then be shorter because it only has to handle the remaining edge modes. Compare the smallest achieved rate with the paired lower bound to obtain the log-time order and the radius required by a fixed polynomial time budget. See the [scope](../science/limitations.md) and the [milestone map](milestones.md).
+
+## When the generator can change
+
+Chapters 2 and 3 supply two different tools for the [scheduled theorem](../science/scheduled.md). First, the physical maps of §§2.4.2–2.4.3 preserve probabilities and remain positive on a larger system. A trace-preserving positive map contracts the trace norm of a Hermitian difference. Indeed, split the difference into its positive and negative parts. Their images are positive with the same two traces, whose sum bounds the norm of their difference. This also holds for a composition, and hence for a propagator obtained by taking limits of small time steps.
+
+The neighboring-pair proof compares two equations that start from the same state. During a short interval their different generators can create a small difference. Later evolution under a common map cannot amplify that difference in trace norm. Integrating these contributions gives the bound in [the lower proof](../science/scheduled.md#why-adjacent-momenta-require-linear-time). The fermionic restriction to even observables and the spatial derivative estimate are supplied there.
+
+Second, apply the adjoint generator of §§3.2.2–3.2.3 to the number of excitations of a **bond mode**. This is the one-mode equation above with zero gain and unit loss. Adding those equations bounds the total excitation count. A state with any excitation contributes at least one to the count, so its probability is at most the mean count. At the switch the small remaining error can be expressed as a trace distance and carried through the unitary stage.
+
+The final step uses a separate two-level calculation. The direction of each pair Hamiltonian changes as the pairing shrinks. The derivative of that direction couples its two eigenvectors. Their accumulating phase difference leads to cancellation, quantified in the [summed error proof](../science/scheduled.md#an-error-estimate-that-sums-over-the-ring). The [six-site example](README.md#a-six-site-test-of-the-schedule) shows why cooling the correct unpaired occupations matters before this rotation begins.

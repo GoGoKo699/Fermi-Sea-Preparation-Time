@@ -2,7 +2,7 @@
 
 ## Model and theorem
 
-Let $`N=4M+2`$ and fill the momenta with $`\cos k>0`$ on the periodic ring, with one physical fermionic mode per site and no auxiliaries. Consider a time-independent Lindbladian with a one-site-translation-invariant quadratic Hamiltonian and translated linear fermionic jump families of radius $`R_J`$. Pairing is allowed. There is no restriction on the strength or spatial range of the Hamiltonian. Let $`g(k)`$ be the sum of squared Fourier jump coefficients for the pair $`\{k,-k\}`$, and normalize by $`\max_k g(k)\le\Gamma`$ for $`\Gamma>0`$, counting the scalar polynomial twice at $`0,\pi`$ by definition. Let $`t`$ attain squared overlap at least fixed $`f\in(0,1)`$ from every parity-invariant physical density matrix. There are $`c_f>0`$ and $`S_f<\infty`$ such that for $`S=N/(R_J+1)\ge S_f`$,
+Let $`N=4M+2`$ and fill the momenta with $`\cos k>0`$ on the periodic ring, with one physical fermionic mode per site and no auxiliaries. Consider a time-independent Lindbladian with a one-site-translation-invariant quadratic Hamiltonian and translated linear fermionic jump families of radius $`R_J`$. Pairing is allowed. There is no restriction on the strength or spatial range of the Hamiltonian. Let $`g(k)`$ be the sum of squared Fourier jump coefficients for the pair $`\{k,-k\}`$, and normalize by $`\max_k g(k)\le\Gamma`$ for $`\Gamma>0`$, counting the scalar polynomial twice at $`0,\pi`$ by definition. Let $`t`$ attain squared overlap at least fixed $`f\in(0,1)`$ from every parity-invariant physical density matrix. There are $`c_f>0`$ and $`S_f\lt\infty`$ such that for $`S=N/(R_J+1)\ge S_f`$,
 
 ```math
 \log(1+\Gamma t)\ge c_f [\log S]^3.
@@ -22,7 +22,7 @@ Fourier mix the translations of the jumps. For distinct $`k,-k`$ use canonical N
 
 The quadratic Hamiltonian is a particle-number-preserving form in this Nambu block, up to a constant. The covariance equation follows from the canonical anticommutation relations or from the standard [quasi-free covariance equation](https://arxiv.org/abs/2112.08344). Translation invariance permits correlations only within these momentum pairs and the two self-conjugate modes. A translation-invariant Gaussian state is a tensor product across these blocks in a fixed fermionic ordering. This includes the Gaussian states with fixed occupation on any one block. The orbit of an initial translation-invariant mixed Gaussian state stays Gaussian and translation-invariant. Cesàro average its covariances and take an accumulation point. The covariance stays in the closed physical set, and the affine equation makes the accumulation point stationary because the time-endpoint difference divided by the averaging time vanishes. The Gaussian state with this covariance is stationary. Thus its overlap $`F`$ is at least $`f`$ under an all-input time guarantee and under the unique-stationary-state hypothesis of the spatial corollary.
 
-At a stationary block, diagonalize $`M`$ with eigenvalues $`m_i`$. The coherent commutator has zero diagonal, and $`G_{ii}=m_iD_{ii}`$. Positivity of $`G`$ gives $`|G_{ij}|\le\sqrt{G_{ii}G_{jj}}`$, and Cauchy–Schwarz yields for any vector $`v`$,
+At a stationary block, diagonalize $`M`$ with eigenvalues $`m_i`$. The coherent commutator has zero diagonal, and $`G_{ii}=m_{i}D_{ii}`$. Positivity of $`G`$ gives $`|G_{ij}|\le\sqrt{G_{ii}G_{jj}}`$, and Cauchy–Schwarz yields for any vector $`v`$,
 
 ```math
 v^\dagger Gv\le(\sum_i|v_i|\sqrt{m_i D_{ii}})^2\le(v^\dagger Mv)\mathrm{Tr}D.
@@ -69,7 +69,7 @@ These root deletions cost at most $`4m`$ further nodes. All deletions together c
 
 The [finite-radius construction](radius_time_tradeoff.md) composes a bounded Fejér polynomial with the inherited positive roots. It gives the matching radius dependence with the same pair cap and whole-state criterion.
 
-The [compact filter](construction.md) uses $`H=0`$ and separate gain/loss, so it is admissible. A constant rescaling adjusts the per-momentum cap to the pair cap. Its analytic whole-register upper bound supplies the stated tight time order whenever its radius fits. At full radius, Fourier-transform the amplitude masks $`\sqrt{\Gamma/2}\,1_{\{\cos k>0\}}`$ for gain and $`\sqrt{\Gamma/2}\,1_{\{\cos k<0\}}`$ for loss back to real space. Each has support on the full ring, the pair cap holds, and the separate gain/loss population formula gives exact worst-input squared overlap $`(1-e^{-\Gamma t/2})^N`$.
+The [compact filter](construction.md) uses $`H=0`$ and separate gain/loss, so it is admissible. A constant rescaling adjusts the per-momentum cap to the pair cap. Its analytic whole-register upper bound supplies the stated tight time order whenever its radius fits. At full radius, Fourier-transform the amplitude masks $`\sqrt{\Gamma/2}\,1_{\{\cos k>0\}}`$ for gain and $`\sqrt{\Gamma/2}\,1_{\{\cos k\lt 0\}}`$ for loss back to real space. Each has support on the full ring, the pair cap holds, and the separate gain/loss population formula gives exact worst-input squared overlap $`(1-e^{-\Gamma t/2})^N`$.
 
 ## Attribution
 
