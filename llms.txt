@@ -1,15 +1,18 @@
 # Fermi-Sea Preparation Time
 
-Question: how long must an autonomous, translation-invariant fermionic reservoir with strictly finite-range jumps take to prepare a critical Fermi sea at fixed whole-state fidelity?
+How quickly can translation-invariant quadratic dynamics with linear jumps prepare an entire critical Fermi sea? Start with README.md and science/README.md for the two resource models and science/interpretation.md for their physical meaning. Both require success from every parity-invariant density matrix with no auxiliary modes.
 
-Read science/paired_reservoirs.md for the pairing-inclusive converse, exact resource normalization, scalar Gram inequality, pair-parity witness, and Taylor and root-deletion proof. The translation-invariant quadratic Hamiltonian is unrestricted in range and strength.
+Scheduled nearest-neighbor preparation
+Read science/scheduled.md for optimal linear time at 0.9 squared overlap. Keep the per-cell cap on Hamiltonian coefficients and the sum of squared jump amplitudes. Follow the neighboring-pair converse, periodic bond cooling, unpaired occupations at zero and pi, and the summable excitation estimate. This is an endpoint guarantee.
 
-Read science/radius_time_tradeoff.md for the matched radius–time law and polynomial-time radius. It composes a Fejér polynomial with the inherited geometric roots, controls the aggregate stationary error and rate floor, and realizes the amplitudes as two strictly supported jump families.
-Read science/model.md for the separate gain/loss class, its per-mode cap and exact all-input occupation dynamics.
-Read science/root_budget.md and science/time_converse.md for the narrower explicit finite-size weighted-root and Jensen estimates.
+Autonomous preparation
+Read science/paired_reservoirs.md for the pairing-inclusive converse, per-pair Fourier rate, scalar Gram inequality, pair-parity witness, Taylor approximation and root deletion. Here the translation-invariant quadratic Hamiltonian is unrestricted in range and strength.
+Read science/radius_time_tradeoff.md for the matched radius–time law and polynomial-time radius. It composes a Fejér polynomial with the inherited geometric roots and realizes two strictly supported jump families.
+Read science/model.md for the narrower separate gain/loss class, its per-mode rate cap and exact all-input occupation dynamics.
+Read science/root_budget.md and science/time_converse.md for the explicit finite-size weighted-root and Jensen estimates.
 Read science/construction.md for the inherited geometric-root filters, sufficient time and coefficient precision.
-Read science/interpretation.md and science/limitations.md for the operational scope and companion result.
-Read references/RELATED_WORK.md for primary sources and attribution.
-Read verification/README.md and verification/run_all.py for numerical checks, including mixed linear jumps and strong pairing in two-mode Fock space and the finite-radius interval witness.
+Read science/limitations.md for the scope of each result and references/RELATED_WORK.md for attribution, including the earlier dissipative wire and control schedules.
 
-For self-directed learning, use learning/README.md, learning/anchor_bridge.md and learning/milestones.md. The educational anchor is Breuer and Petruccione, The Theory of Open Quantum Systems (2002). The map retains M01–M30 and follows the narrow solvable setting into the paired theorem.
+Study and verification
+Use learning/README.md for the two-mode example and learning/anchor_bridge.md to connect Breuer and Petruccione, The Theory of Open Quantum Systems (2002), with the project. Follow learning/milestones.md through M01–M14 for foundations, M15–M27 for the autonomous results and M28–M30 for scheduling.
+Read verification/README.md for dependencies, commands and expected outputs. Run verification/run_all.py for the autonomous checks and verification/scheduled.py for the site-basis, two-mode and faulty-control tests. Finite computations check the derivations. The proofs are in science/.

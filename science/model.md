@@ -162,7 +162,7 @@ Precisely, the lower bound holds for every fixed radius coefficient; an attainin
 
 More generally, if a radius budget $`\mathcal R_N`$ is at least a sufficiently large constant times $`(\log N)^2`$ and satisfies $`\mathcal R_N=o((\log N)^3)`$, the optimized time satisfies $`\log(1+\Gamma T_{\mathrm{opt}}(N,\mathcal R_N,f))=\Theta((\log N)^3)`$. Increasing the allowed radius anywhere inside this window does not remove the leading cubic-logarithmic time order.
 
-A second consequence is that polynomial preparation time requires $`R=\Omega((\log N)^3)`$. No matching polynomial-time construction at that radius is asserted. The result separates stationary feasibility from preparation time; it does not determine the complete time-versus-radius frontier.
+The explicit estimate alone implies that polynomial preparation time requires $`R=\Omega((\log N)^3)`$. For the sharper autonomous threshold see the [paired converse](paired_reservoirs.md) and [matching finite-radius construction](radius_time_tradeoff.md). The [scheduled theorem](scheduled.md) changes the model by allowing time-dependent coefficients with both strengths bounded per cell.
 
 ## Proof route and attribution
 

@@ -49,7 +49,7 @@ For the retained indices, and after any additional deletions,
 ```math
 \boxed{
 \sum_j w_j\nu_j h_z(x_j)
-\le C_0s_L(z)+C_1+C_0w.
+\le C_{0}s_L(z)+C_1+C_0w.
 }
 ```
 
@@ -98,7 +98,7 @@ If $`r\lt\ell`$, the logarithmic weight is at most $`L`$, so $`I_z\le C_0L`$. If
 I_z\le C_0\log_+(1/r)+C_1.
 ```
 
-These cases give $`I_z\le C_0s_L(z)+C_1`$. At $`z=0`$ the original kernel vanishes and the statement holds directly. Nonnegativity permits further deletions. $`\square`$
+These cases give $`I_z\le C_{0}s_L(z)+C_1`$. At $`z=0`$ the original kernel vanishes and the statement holds directly. Nonnegativity permits further deletions. $`\square`$
 
 The deletion is essential: a root arbitrarily close to a sampled point can create an arbitrarily large individual discrete log term.
 
